@@ -1,0 +1,131 @@
+body{
+background:#d66f63;
+margin:0;
+}
+
+.padre{
+
+display:grid;
+
+grid-template-columns:2fr 2fr 1fr;
+
+grid-template-rows:80px 70px 200px 200px 200px 120px 120px;
+
+gap:15px;
+
+padding:20px;
+
+grid-template-areas:
+
+"nombre nombre nombre"
+
+"m1 m2 c1"
+
+"img img c2"
+"img img c3"
+"img img c4"
+
+"m3 m4 web"
+"m3 m5 web";
+
+}
+
+.padre div{
+background:#d9ff57;
+display:flex;
+justify-content:center;
+align-items:center;
+font-weight:bold;
+}
+
+/* AREAS */
+
+.nombre{grid-area:nombre;}
+
+.m1{grid-area:m1;}
+.m2{grid-area:m2;}
+
+.c1{grid-area:c1;}
+.c2{grid-area:c2;}
+.c3{grid-area:c3;}
+.c4{grid-area:c4;}
+
+.img{grid-area:img;}
+
+.m3{grid-area:m3;}
+.m4{grid-area:m4;}
+.m5{grid-area:m5;}
+
+.web{grid-area:web;}
+
+/* Panda en cajas */
+.img{
+  position: relative;
+  overflow: hidden;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.panda{
+  position: relative;
+  width: 180px;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.panda .oreja{
+  position: absolute;
+  top: -8px;
+  width: 46px;
+  height: 46px;
+  background: #f08534;
+  border-radius: 50%;
+}
+.panda .oreja1{ left: 20px; }
+.panda .oreja2{ right: 20px; }
+
+.panda .cara{
+  position: relative;
+  margin-top: 22px;
+  width: 120px;
+  height: 120px;
+  background: #4b7ce0;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.panda .ojo,
+.panda .nariz{
+  position: absolute;
+  background: #f08534;
+  border-radius: 50%;
+}
+
+.panda .ojo{
+  width: 20px;
+  height: 20px;
+  top: 26px;
+}
+.panda .ojo1{ left: 32px; }
+.panda .ojo2{ right: 32px; }
+
+.panda .nariz{
+  width: 34px;
+  height: 24px;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.panda .cuerpo{
+  width: 160px;
+  height: 120px;
+  margin-top: 12px;
+  background: #4b7ce0;
+  border-radius: 50%;
+  box-shadow: inset 0 -10px 0 rgba(0,0,0,0.08);
+}
